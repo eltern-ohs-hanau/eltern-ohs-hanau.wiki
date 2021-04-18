@@ -2,15 +2,15 @@
 
 layout: post
 
-title: "Verwendung des Authors"
+title: "Quellen zu freiem Unterrichtsmaterial"
 
-date: 2021-04-12 09:00:00 +0200
+date: 2021-04-18 09:00:00 +0200
 
 category: kategorie-material
 
-author: muster
+author: bitbauer
 
-short-description: Geben Sie denjenigen Anerkennung, die Ihre Beiträge schreiben
+short-description: Eine Auflistung frei verfügbarer Unterrichtsmaterialien für Schüler:innen und Lehrer:innen
 
 ---
 
